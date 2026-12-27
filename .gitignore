@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+data/
+*.json
+!sample_data/*.json
+.pytest_cache/
+.DS_Store
